@@ -1,0 +1,275 @@
+* {
+	margin: 0;
+	padding: 0;
+	background-size: border-box;
+}
+
+body{
+	background-image: url(https://zefirka.club/wallpapers/uploads/posts/2023-02/1676432034_zefirka-club-p-beskonechnii-fon-dlya-saita-23.jpg);
+	background-size: cover;
+	background-repeat: no-repeat;
+	background-attachment: fixed;
+	flex-wrap:;
+}
+
+.nav {
+	position: relative;
+	display: flex;
+	justify-content: space-around;
+	align-items: center;
+}
+
+.home {
+	color: white;
+	font-size: 20px;
+}
+
+.links {
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-around;
+	gap: 50px;
+	align-items: center;
+	height: 100px;	
+}
+
+
+.btn {
+	display: none;
+	
+}
+
+.row {
+	display: flex;
+	flex-wrap: wrap;
+	margin: 0 200px;
+	justify-content: center;
+	align-items: flex-start;
+	font-size: 20px;
+	gap: 50px;
+	margin-top: 25px;
+}
+
+.info{
+	display: flex;
+	flex-wrap: wrap;
+	flex-direction: column;
+	justify-content: center;
+	align-items: center;
+	width: 300px;
+}
+
+.about-img {
+	width: 100px;
+}
+
+@media screen and (max-width: 1000px){
+	.links {
+	gap: 50px;
+	position: absolute;
+	display: flex;
+	justify-content: space-between;
+	flex-direction: column;
+	left: 0;
+	top: 100px;
+}
+
+.btn {
+	display: block;
+}
+
+.toggle {
+	display: none;
+}
+}
+
+.header {
+	text-align: center;
+	font-weight: bold;
+	font-size: 50px;
+}
+
+.content-description {
+	margin-top: 15px;
+	font-size: 20px;
+}
+
+.content {
+	font-size: 25px;
+}
+
+.rainbow {
+	margin: auto;
+}
+
+.jealous{
+	width: 95%;
+	margin: 0 auto;
+	border: 4px solid black;
+	padding: 20px;
+	background: beige;
+	display: flex;
+	flex-wrap: wrap;
+	flex-direction: column;
+}
+
+img{
+	float: left;
+	margin: 20px 20px 20px 20px;
+	font-weight: bold;
+}
+
+.header {
+	color: #F5EBEB;
+}
+
+.blood{
+	text-align: center;
+	text-decoration: underline;
+	color: #F5EBEB;
+	margin-top: 50px;
+	font-size: 50px;
+}
+
+
+.lock {
+	color: #F5EBEB;
+
+}
+
+.focus {
+	color: #F5EBEB;
+
+}
+
+li{list-style-type: none;
+}
+
+.link {
+	color: #f5ebeb;
+	font-size: 22px;
+}
+
+.rain {
+	width: 100%;
+
+}
+
+img{
+	float: left;
+	margin: 20px 20px 20px 20px;
+	font-weight: bold;
+}
+
+.cold {
+	color: white;
+	text-align: center;
+	margin-top: 50px;
+	font-size: 50px;
+	text-decoration: underline;
+}
+
+.projects {
+	width: 90%;
+	margin: 0 auto;
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 50px;
+}
+
+.calling{
+  width: 50%;
+  margin: 0 auto;
+}
+
+form {
+  width: 90%;
+  margin: 30px auto;
+  color: white;
+  box-shadow: 0px 0px 5px black;
+  padding: 15px;
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  margin-top: 15px;
+}
+
+input[type=text],
+input[type=email],
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+}
+
+button {
+  background-color: #4CAF50;
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+.grow {
+	color: white;
+	text-align: center;
+	border: 5px solid gray;
+	background: black;
+}
+
+
+
+.sites {
+	width: 100%;
+	margin: 0 auto;
+	display: flex;
+	flex-wrap: wrap;
+	justify-content: space-around;
+}
+
+.site{
+	width: 50px;
+}
+
+
+.bright {
+
+	justify-content: center;
+	align-items: center;
+	width: 90%;
+	margin: 0 auto;
+	gap: 50px;
+}
+
+.hair {
+	display: flex;
+}
+
+.tgl {
+	display: flex;
+	text-align: center;
+	gap: 20px;
+}
+
+@media screen and (max-width: 1000px){
+.projects {
+	display: flex;
+	flex-direction: column;
+}
+}
+
+@media screen and (max-width: 400px){
+	img{
+		float: none;
+	}
+}
